@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Inicio - Warframe Tenno Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">WARFRAME <span>TENNO HUB</span></div>
+        <button id="theme-toggle" class="btn-toggle">Cambiar Modo</button>
+    </header>
+
+    <section class="hero">
+        <h1>Despierta, Tenno</h1>
+        <p>Tu guía definitiva para dominar el Sistema Origen y administrar tus recursos.</p>
+    </section>
+
+    <main class="container">
+        
+        <section class="card">
+            <h2>🚀 Lo que debes saber al empezar</h2>
+            <p>Warframe puede ser abrumador al principio. Aquí tienes las reglas de oro:</p>
+            <ul>
+                <li><strong>No gastes tu Platinum inicial:</strong> Te dan 50 de Platinum gratis. Úsalos <em>únicamente</em> para comprar ranuras (slots) de Warframes y armas.</li>
+                <li><strong>Sube todo a nivel 30:</strong> El nivel de tu cuenta (Rango de Maestría) solo sube cuando subes de nivel tus armas y Warframes por primera vez.</li>
+                <li><strong>Los Mods lo son todo:</strong> El daño no viene del arma en sí, sino de los mods que le equipas. ¡Mejóralos siempre que puedas!</li>
+            </ul>
+        </section>
+
+        <section class="card plat-section">
+            <h2>💎 Guía del Platinum (Moneda Premium)</h2>
+            <p>El Platinum (Plt) es la moneda de pago, pero <strong>puedes conseguirla 100% gratis</strong> comerciando con otros jugadores.</p>
+            
+            <div class="plat-grid">
+                <div class="plat-box">
+                    <h3>¿Cómo conseguirlo gratis?</h3>
+                    <p>Abre Reliquias del Vacío en misiones de Fisura. Vende las partes de Warframes y armas "Prime" que obtengas a otros jugadores usando la web externa <em>warframe.market</em>.</p>
+                </div>
+                <div class="plat-box">
+                    <h3>¿En qué gastarlo?</h3>
+                    <p>Prioriza siempre: Ranuras de inventario, Catalizadores y Reactores Orokin (papas), y reactivadores de mods. Deja la cosmética para cuando te sobre el dinero.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card interactivo">
+            <h2>Calcular Valor en Platinum</h2>
+            <p>¿Quieres saber cuánto Platinum necesitas para espacios de inventario básicos?</p>
+            
+            <div class="calculadora">
+                <label for="slots-warframe">Ranuras de Warframe (20 Plt c/u):</label>
+                <input type="number" id="slots-warframe" min="0" value="0">
+                
+                <label for="slots-armas">Ranuras de Armas (12 Plt por dos ranuras):</label>
+                <input type="number" id="slots-armas" min="0" value="0">
+                
+                <button onclick="calcularPlat()">Calcular Total</button>
+                <h3 id="resultado-plat">Total estimado: 0 💎</h3>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Warframe Tenno Hub. Creado para la comunidad de ninjas espaciales.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
