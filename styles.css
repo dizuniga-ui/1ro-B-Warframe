@@ -1,0 +1,187 @@
+/* Variables para cambiar de modo claro/oscuro fácilmente */
+:root {
+    --bg-color: #0a0e14;
+    --card-bg: #111722;
+    --text-color: #e2e8f0;
+    --accent-color: #cda250; /* Dorado Orokin */
+    --accent-blue: #00d2ff;
+    --border-color: #222c3c;
+}
+
+/* Estilos para el Modo Claro */
+.light-mode {
+    --bg-color: #f0f2f5;
+    --card-bg: #ffffff;
+    --text-color: #1a202c;
+    --accent-color: #b7791f;
+    --border-color: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--card-bg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--accent-color);
+}
+
+.btn-toggle {
+    background: transparent;
+    border: 2px solid var(--accent-color);
+    color: var(--text-color);
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-toggle:hover {
+    background-color: var(--accent-color);
+    color: #000;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: linear-gradient(rgba(10, 14, 20, 0.8), rgba(10, 14, 20, 0.9)), url('https://via.placeholder.com/1200x400') center/cover;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+/* Contenedor y Tarjetas */
+.container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+ul {
+    margin-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+/* Grid de Platinum */
+.plat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.plat-box {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px dashed var(--border-color);
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+.plat-box h3 {
+    color: var(--accent-blue);
+    margin-bottom: 0.5rem;
+}
+
+/* Formulario / Calculadora */
+.calculadora {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin-top: 1rem;
+}
+
+.calculadora label {
+    margin-bottom: 0.3rem;
+    font-size: 0.9rem;
+}
+
+.calculadora input {
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+}
+
+.calculadora button {
+    background-color: var(--accent-color);
+    color: black;
+    border: none;
+    padding: 0.7rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+.calculadora button:hover {
+    background-color: #fff;
+    box-shadow: 0 0 10px var(--accent-color);
+}
+
+#resultado-plat {
+    margin-top: 1rem;
+    color: var(--accent-blue);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.8rem;
+    color: #718096;
+    border-top: 1px solid var(--border-color);
+}
